@@ -56,6 +56,10 @@ public class BootstrapData implements CommandLineRunner {
         //Asignamos los libros al autor
         aidenSaved.getBooks().add(dddSaved);
         lucasSaved.getBooks().add(orvSaved);
+
+        //Asignar autor a libros
+        dddSaved.getAuthors().add(aidenSaved);
+        orvSaved.getAuthors().add(lucasSaved);
         //Asignamos editorial a libros
         dddSaved.setPublisher(pSaved);
         orvSaved.setPublisher(pSaved);
